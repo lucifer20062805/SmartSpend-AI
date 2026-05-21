@@ -1,0 +1,13 @@
+{
+  "name": "@smartspend/api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "dependencies": {
+    "@smartspend/types": "1.0.0",
+    "@smartspend/core": "1.0.0",
+    "@supabase/supabase-js": "^2.39.8"
+  }
+}

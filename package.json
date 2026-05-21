@@ -1,0 +1,29 @@
+{
+  "name": "smartspend-ai-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "SmartSpend AI premium expense tracker monorepo",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev -w apps/web",
+    "build:web": "npm run build -w apps/web",
+    "build:packages": "npm run build --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present"
+  },
+  "keywords": [
+    "fintech",
+    "expense-tracker",
+    "monorepo",
+    "savings-first",
+    "react",
+    "react-native"
+  ],
+  "author": "SmartSpend AI",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.2.2"
+  }
+}

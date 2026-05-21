@@ -1,0 +1,11 @@
+{
+  "name": "@smartspend/types",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "dependencies": {
+    "zod": "^3.22.4"
+  }
+}
